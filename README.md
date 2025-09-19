@@ -4,7 +4,7 @@
 
 ---
 
-## [**Chương 1. Tổng quan về mạng máy tính**](chuong01)
+## [**Chương 1. Tổng quan về mạng máy tính**](chuong01.md)
 
 - Khái niệm mạng máy tính.
 - Lịch sử phát triển mạng.
@@ -14,7 +14,7 @@
 
 ---
 
-## [**Chương 2. Mô hình tham chiếu OSI và TCP/IP**](chuong02)
+## [**Chương 2. Mô hình tham chiếu OSI và TCP/IP**](chuong02.md)
 
 - Giới thiệu mô hình OSI (7 tầng).
 - Chức năng từng tầng.
@@ -24,7 +24,7 @@
 
 ---
 
-## [**Chương 3. Tầng Vật lý (Physical Layer)**](chuong03)
+## [**Chương 3. Tầng Vật lý (Physical Layer)**](chuong03.md)
 
 - Chức năng tầng vật lý.
 - Các loại tín hiệu: tương tự, số.
@@ -34,7 +34,7 @@
 
 ---
 
-## [**Chương 4. Tầng Liên kết dữ liệu (Data Link Layer)**](chuong04)
+## [**Chương 4. Tầng Liên kết dữ liệu (Data Link Layer)**](chuong04.md)
 
 - Chức năng tầng liên kết dữ liệu.
 - Khung (frame) và địa chỉ MAC.
@@ -44,7 +44,7 @@
 
 ---
 
-## [**Chương 5. Tầng Mạng (Network Layer)**](chuong05)
+## [**Chương 5. Tầng Mạng (Network Layer)**](chuong05.md)
 
 - Chức năng định tuyến và địa chỉ IP.
 - IPv4: cấu trúc, subnet, VLSM, CIDR.
@@ -54,7 +54,7 @@
 
 ---
 
-## [**Chương 6. Tầng Giao vận (Transport Layer)**](chuong06)
+## [**Chương 6. Tầng Giao vận (Transport Layer)**](chuong06.md)
 
 - Chức năng tầng giao vận.
 - Giao thức TCP: kết nối, kiểm soát luồng, đảm bảo tin cậy.
@@ -63,7 +63,7 @@
 
 ---
 
-## [**Chương 7. Tầng Phiên, Tầng Trình diễn, Tầng Ứng dụng**](chuong07)
+## [**Chương 7. Tầng Phiên, Tầng Trình diễn, Tầng Ứng dụng**](chuong07.md)
 
 - Tầng Phiên (Session): quản lý phiên giao tiếp.
 - Tầng Trình diễn (Presentation): mã hóa, nén, bảo mật.
@@ -71,7 +71,7 @@
 
 ---
 
-## [**Chương 8. An ninh mạng máy tính**](chuong08)
+## [**Chương 8. An ninh mạng máy tính**](chuong08.md)
 
 - Các nguy cơ tấn công mạng (DoS, Man-in-the-Middle, Phishing…).
 - Cơ chế bảo mật: mã hóa, chữ ký số, chứng thực.
@@ -80,7 +80,7 @@
 
 ---
 
-## [**Chương 9. Mạng không dây và di động**](chuong09)
+## [**Chương 9. Mạng không dây và di động**](chuong09.md)
 
 - Wi-Fi: chuẩn IEEE 802.11.
 - Bluetooth, ZigBee.
@@ -89,7 +89,7 @@
 
 ---
 
-## [**Chương 10. Thực hành và triển khai mạng**](chuong10)
+## [**Chương 10. Thực hành và triển khai mạng**](chuong10.md)
 
 - Cấu hình mạng LAN cơ bản.
 - Cấu hình IP tĩnh/dynamic (DHCP).
@@ -99,7 +99,7 @@
 
 ---
 
-## [**Chương 11. Xu hướng mạng máy tính hiện đại**](chuong11)
+## [**Chương 11. Xu hướng mạng máy tính hiện đại**](chuong11.md)
 
 - Mạng Software-Defined Networking (SDN).
 - Điện toán đám mây và mạng ảo (Cloud & Virtual Networking).

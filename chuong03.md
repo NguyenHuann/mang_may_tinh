@@ -126,3 +126,50 @@ Tầng vật lý sử dụng nhiều loại môi trường để truyền tín h
 - Dữ liệu số cần được **mã hóa và điều chế** để có thể truyền trên kênh vật lý.
 
 ---
+
+Quá tốt 👌. Để sinh viên **không chỉ học lý thuyết mà còn thực hành**, mình sẽ soạn **bài tập thực hành cho Chương 3 và Chương 4**. Các bài tập này kết hợp giữa tính toán, nhận diện, và mô phỏng thực tế bằng phần mềm như **Wireshark, Packet Tracer, GNS3**.
+
+---
+
+## 🎓 **Bài tập thực hành Chương 3 – Tầng Vật lý**
+
+### **Bài tập 3.1: Tính băng thông và tốc độ truyền thực tế**
+
+- Một đường truyền cáp quang có băng thông lý thuyết là **1 Gbps**. Do ảnh hưởng nhiễu và suy hao, hiệu suất chỉ đạt **85%**.
+  👉 Hãy tính tốc độ truyền thực tế (Throughput) mà người dùng nhận được.
+
+> Gợi ý: Throughput = Bandwidth × Hiệu suất.
+
+---
+
+### **Bài tập 3.2: Phân biệt tín hiệu NRZ và Manchester**
+
+- Vẽ dạng sóng biểu diễn chuỗi bit `1011001` bằng hai phương pháp mã hóa:
+
+  1. NRZ (Non-Return-to-Zero).
+  2. Manchester.
+     👉 Hãy chỉ ra ưu/nhược điểm của mỗi loại.
+
+> Gợi ý: NRZ dễ triển khai nhưng khó đồng bộ; Manchester có đồng bộ nội tại nhưng tốn gấp đôi băng thông.
+
+---
+
+### **Bài tập 3.3: So sánh tốc độ cáp UTP và cáp quang**
+
+- Cáp UTP Cat5e hỗ trợ tối đa **1 Gbps** ở khoảng cách 100m.
+- Cáp quang multimode hỗ trợ tối đa **10 Gbps** ở khoảng cách 2km.
+  👉 Hãy so sánh:
+
+1. Ưu/nhược điểm của UTP và quang trong mạng doanh nghiệp.
+2. Nêu tình huống nào nên chọn UTP, tình huống nào nên chọn quang.
+
+---
+
+### **Bài tập 3.4: Quan sát thực tế**
+
+- Dùng **cáp mạng và bộ test dây** để nhận biết các chuẩn bấm dây (T568A và T568B).
+- Ghi lại kết quả đo chiều dài cáp, chất lượng tín hiệu (nếu có thiết bị test chuyên dụng).
+
+---
+
+[Đáp án](./dap_an/chuong03.md)
