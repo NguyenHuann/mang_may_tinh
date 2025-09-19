@@ -1,7 +1,3 @@
-Rõ rồi 👍. Mình sẽ soạn chi tiết **Chương 4 – Tầng Liên kết dữ liệu (Data Link Layer)** như một phần giáo trình, gồm lý thuyết, ví dụ, sơ đồ minh họa (bạn có thể chèn hình vào khi biên soạn), và phần tóm tắt cuối chương.
-
----
-
 # **Chương 4. Tầng Liên kết dữ liệu (Data Link Layer)**
 
 ---
